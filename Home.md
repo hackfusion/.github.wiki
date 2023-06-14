@@ -2,7 +2,7 @@
 
 Welcome to the HackFusion Wiki! :rocket:
 
-![HackFusion Logo](https://github.com/hackfusion/.github/blob/4240a622f121350f3975cea4a87614e95095c827/hackfusion-logo.jpg)
+![HackFusion Logo](https://github.com/hackfusion/.github/blob/0dad4be286eee905528ddf80d05c6f7a5cae5708/hackfusion-1.jpg)
 
 ## Introduction
 
